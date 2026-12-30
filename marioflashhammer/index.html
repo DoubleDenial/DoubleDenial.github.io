@@ -135,8 +135,8 @@
 				<button id="helpButton">Help</button>
 			</div>
 			<div class="horiz">
-				<button id="undoButton">Undo</button>
-				<button id="redoButton">Redo</button>
+				<button id="undoButton" title="Undo (Ctrl+Z)">Undo</button>
+				<button id="redoButton" title="Undo (Ctrl+Y)">Redo</button>
 			</div>
 			<select id="zoneSelect">
 				<option value="0">Main Level</option>
@@ -170,6 +170,8 @@
 				<div id="metadataPane">
 					<div data-name="levelInfo">
 						<p>Level name: <input data-name="nameDisplay"/></p>
+						<div data-name="entryArea"></div>
+						<p data-name="widthDisplay">Zone width: <span data-name="zoneWidth">20</span><br/></p>
 						<div data-name="fillArea"></div>
 						<p style="margin-bottom: 0;">Author?: <input type="checkbox" data-name="authorToggle"/> <input data-name="author" style="display: none;"/><br/>
 						Author comment?: <input type="checkbox" data-name="authorCommentToggle"/></p>
@@ -192,6 +194,11 @@
 						<p>The red bars show where the camera will pan to; keep it within the level bounds, or your exit will be ugly.</p>
 						<p>Press escape, backspace, or delete to cancel this action.</p>
 						<button data-name="placeFlagCancel">Cancel</button>
+					</div>
+					<div data-name="placeWidthHint">
+						<p>Use the mouse to set the width of the current zone.</p>
+						<p>Press escape, backspace, or delete to cancel this action.</p>
+						<button data-name="placeWidthCancel">Cancel</button>
 					</div>
 				</div>
 				<div id="lookPane">
@@ -278,8 +285,8 @@
 		<div class="dialog" id="helpDialog">
 			<div>
 				<p><b>MarioFlashHammer</b> - for building, viewing, and editing Super Mario Flash levels<br/>
-				Version 1.0 (12/7/2025)</p>
-				<p>For questions, suggestions, or bug reports, <a href="https://doubledenial.neocities.org">contact me</a>.</p>
+				Version 1.01 (12/30/2026)</p>
+				<p>For questions, suggestions, or bug reports, <a href="https://doubledenial.com">contact me</a>.</p>
 				<p>
 					<label for="helpDialogSkinOption">Skin: </label><select id="helpDialogSkinOption">
 						<option value="light">Light</option>
